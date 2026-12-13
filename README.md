@@ -9,7 +9,7 @@
 </p>
 
 <h3>
-Robotics • Embedded Systems • Automation • Software Engineering
+Robotics • Automation • Software 
 </h3>
 
 <p>
